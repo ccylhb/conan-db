@@ -7,3 +7,5 @@ dist.bak/
 _push.log
 _*.log
 _conan_*.log
+build_*.log
+deploy_*.log
